@@ -18,6 +18,7 @@ The Jira MCP service could not initialize in this environment because its execut
 - **Result:** 4 passed, 0 failed, 0 skipped, 0 flaky
 - **Run start (UTC):** 2026-12-07 18:11:00
 - **Manual browser smoke check:** Opened Swag Labs and logged in as `standard_user`; the browser reached `/inventory.html`.
+- **Console observation:** The manual browser session logged three errors: one unload permissions-policy violation and two Backtrace telemetry requests returning HTTP 401. These did not fail the login assertions; investigate separately if telemetry or console cleanliness is in scope.
 - **Result detail:** See [KAN-4-Test-Execution-Report_9.xlsx](./KAN-4-Test-Execution-Report_9.xlsx).
 
 ## Test results
